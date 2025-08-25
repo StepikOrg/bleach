@@ -1,0 +1,9 @@
+-e .
+
+black==22.8.0; implementation_name == 'cpython'
+build==0.9.0
+mypy==0.971; implementation_name =='cpython'
+pytest==7.0.1
+setuptools
+tox==3.28.0
+wheel
